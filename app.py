@@ -4,7 +4,7 @@ from http.server import BaseHTTPRequestHandler, HTTPServer
 
 
 def health():
-    return {"status": "broken"}
+    return {"status": "ok"}
 
 
 class Handler(BaseHTTPRequestHandler):
